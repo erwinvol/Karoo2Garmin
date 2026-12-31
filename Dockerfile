@@ -1,6 +1,6 @@
 FROM python:3.11-slim
 
-ARG VERSION=1.0.2
+ARG VERSION=1.0.3
 ARG REVISION=unknown
 ARG CREATED=""
 
